@@ -20,11 +20,11 @@
     },
     "homepage": "https://www.maxprograms.com/products/tmxvalidator.html",
     "devDependencies": {
-        "electron": "^44.5.1",
+        "electron": "^45.5.0",
         "typescript": "^6.0.3"
     },
     "dependencies": {
         "typesbcp47": "^1.26.2",
-        "typesxml": "^2.6.0"
+        "typesxml": "^2.9.0"
     }
 }
